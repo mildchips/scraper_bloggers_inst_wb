@@ -1,0 +1,10 @@
+date_from: "2024-09-01"
+date_to: "2025-04-01"
+keywords:
+  - "пижама"
+  - "пижам"
+  - "пижамы"
+  - "пижаму"
+wb_sku_regex:
+  - "\\b\\d{6,10}\\b"
+  - "wildberries\\.(?:ru|by|kz)/catalog/(\\d+)"
